@@ -59,6 +59,7 @@ public class Pantalla extends javax.swing.JFrame {
         jRBradianes.setText("Cambiar a Radianes");
 
         jbtnConvertir.setFont(new java.awt.Font("Segoe UI", 0, 18)); // NOI18N
+        jbtnConvertir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/icons8-aprobar-y-actualizar-48.png"))); // NOI18N
         jbtnConvertir.setText("Convertir");
         jbtnConvertir.addActionListener(new java.awt.event.ActionListener() {
             public void actionPerformed(java.awt.event.ActionEvent evt) {
